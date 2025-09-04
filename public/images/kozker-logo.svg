@@ -1,0 +1,15 @@
+<svg width="120" height="40" viewBox="0 0 120 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="120" height="40" rx="8" fill="#f97316"/>
+  
+  <!-- K Letter -->
+  <path d="M8 12h4v4h-4v-4zm0 8h4v8h-4v-8zm4-4h8l-4 4 4 4h-8l4-4-4-4z" fill="white"/>
+  
+  <!-- KozkerTech Text -->
+  <text x="24" y="16" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="white">Kozker</text>
+  <text x="24" y="28" font-family="Arial, sans-serif" font-size="8" fill="white" opacity="0.9">Tech</text>
+  
+  <!-- Tech accent -->
+  <circle cx="100" cy="20" r="6" fill="#ea580c"/>
+  <path d="M96 20l3 3 6-6" stroke="white" stroke-width="1.5" fill="none"/>
+</svg>

@@ -1,0 +1,677 @@
+/* KozkerTech Admin Custom Styling */
+
+/* Custom CSS Variables for KozkerTech Brand Colors */
+:root {
+  --kozker-primary: #f97316; /* Orange - Primary Brand Color */
+  --kozker-secondary: #ea580c; /* Dark Orange - Secondary */
+  --kozker-accent: #fb923c; /* Light Orange - Accent */
+  --kozker-dark: #1f2937; /* Dark Grey - Primary Text */
+  --kozker-dark-light: #374151; /* Medium Dark Grey */
+  --kozker-dark-lighter: #4b5563; /* Lighter Dark Grey */
+  --kozker-white: #ffffff; /* Pure White */
+  --kozker-light: #f9fafb; /* Off White */
+  --kozker-border: #e5e7eb; /* Light Border */
+}
+
+/* Override Payload's default theme colors with KozkerTech Brand */
+[data-theme="light"] {
+  --theme-elevation-0: var(--kozker-white);
+  --theme-elevation-50: var(--kozker-light);
+  --theme-elevation-100: #f3f4f6;
+  --theme-elevation-200: var(--kozker-border);
+  --theme-elevation-300: #d1d5db;
+  --theme-elevation-400: #9ca3af;
+  --theme-elevation-500: var(--kozker-dark-lighter);
+  --theme-elevation-600: var(--kozker-dark-light);
+  --theme-elevation-700: var(--kozker-dark);
+  --theme-elevation-800: #111827;
+  --theme-elevation-900: #000000;
+  --theme-elevation-1000: #000000;
+  
+  /* KozkerTech Orange Success Colors */
+  --theme-success-50: #fff7ed;
+  --theme-success-100: #ffedd5;
+  --theme-success-200: #fed7aa;
+  --theme-success-300: #fdba74;
+  --theme-success-400: #fb923c;
+  --theme-success-500: var(--kozker-primary);
+  --theme-success-600: var(--kozker-secondary);
+  --theme-success-700: #c2410c;
+  --theme-success-800: #9a3412;
+  --theme-success-900: #7c2d12;
+  
+  /* KozkerTech Orange Warning Colors */
+  --theme-warning-50: #fff7ed;
+  --theme-warning-100: #ffedd5;
+  --theme-warning-200: #fed7aa;
+  --theme-warning-300: #fdba74;
+  --theme-warning-400: #fb923c;
+  --theme-warning-500: var(--kozker-primary);
+  --theme-warning-600: var(--kozker-secondary);
+  --theme-warning-700: #c2410c;
+  --theme-warning-800: #9a3412;
+  --theme-warning-900: #7c2d12;
+  
+  /* KozkerTech Dark Grey Error Colors */
+  --theme-error-50: #f9fafb;
+  --theme-error-100: #f3f4f6;
+  --theme-error-200: #e5e7eb;
+  --theme-error-300: #d1d5db;
+  --theme-error-400: #9ca3af;
+  --theme-error-500: var(--kozker-dark-lighter);
+  --theme-error-600: var(--kozker-dark-light);
+  --theme-error-700: var(--kozker-dark);
+  --theme-error-800: #111827;
+  --theme-error-900: #000000;
+  
+  --theme-text-primary: var(--kozker-dark);
+  --theme-text-secondary: var(--kozker-dark-lighter);
+  --theme-text-tertiary: #9ca3af;
+  
+  --theme-bg-primary: var(--kozker-white);
+  --theme-bg-secondary: var(--kozker-light);
+  --theme-bg-tertiary: #f3f4f6;
+  
+  --theme-border-color: var(--kozker-border);
+  --theme-border-color-light: #f3f4f6;
+}
+
+/* Custom Logo Styling */
+.nav__brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  position: relative;
+}
+
+.nav__brand::before {
+  content: "K";
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background: var(--kozker-white);
+  color: var(--kozker-primary);
+  border-radius: 8px;
+  font-weight: 900;
+  font-size: 1.25rem;
+  margin-right: 0.5rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.nav__brand img {
+  height: 32px;
+  width: auto;
+  max-width: 120px;
+}
+
+/* Custom Header Styling */
+.nav {
+  background: linear-gradient(135deg, var(--kozker-primary) 0%, var(--kozker-secondary) 100%);
+  border-bottom: 3px solid var(--kozker-accent);
+  box-shadow: 0 2px 8px rgba(249, 115, 22, 0.2);
+}
+
+.nav__brand h1 {
+  color: var(--kozker-white);
+  font-weight: 700;
+  font-size: 1.25rem;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+/* Custom Sidebar Styling */
+.nav__group {
+  background: var(--kozker-white);
+  border-right: 1px solid var(--kozker-border);
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.05);
+}
+
+.nav__group-item {
+  color: var(--kozker-dark);
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.nav__group-item:hover {
+  background: var(--kozker-primary);
+  color: var(--kozker-white);
+  transform: translateX(4px);
+  box-shadow: 0 2px 8px rgba(249, 115, 22, 0.3);
+}
+
+.nav__group-item--active {
+  background: var(--kozker-primary);
+  color: var(--kozker-white);
+  border-left: 4px solid var(--kozker-accent);
+  box-shadow: 0 2px 8px rgba(249, 115, 22, 0.3);
+}
+
+/* Custom Button Styling */
+.btn--style-primary {
+  background: var(--kozker-primary);
+  border-color: var(--kozker-primary);
+  color: var(--kozker-white);
+  font-weight: 600;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.btn--style-primary:hover {
+  background: var(--kozker-secondary);
+  border-color: var(--kozker-secondary);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(249, 115, 22, 0.4);
+}
+
+.btn--style-secondary {
+  background: var(--kozker-dark);
+  border-color: var(--kozker-dark);
+  color: var(--kozker-white);
+  font-weight: 600;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.btn--style-secondary:hover {
+  background: var(--kozker-dark-light);
+  border-color: var(--kozker-dark-light);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(31, 41, 55, 0.4);
+}
+
+/* Custom Form Styling */
+.field-type-text input:focus,
+.field-type-textarea textarea:focus,
+.field-type-email input:focus {
+  border-color: var(--kozker-primary);
+  box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.15);
+  outline: none;
+}
+
+/* Custom Card Styling */
+.card {
+  border: 1px solid var(--theme-border-color);
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease;
+}
+
+.card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+/* Custom Table Styling */
+.table {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.table th {
+  background: linear-gradient(135deg, var(--kozker-primary) 0%, var(--kozker-secondary) 100%);
+  color: var(--kozker-white);
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.875rem;
+  letter-spacing: 0.05em;
+  padding: 1rem;
+}
+
+.table tr:nth-child(even) {
+  background: var(--kozker-light);
+}
+
+.table tr:hover {
+  background: rgba(249, 115, 22, 0.08);
+  transform: scale(1.01);
+  transition: all 0.2s ease;
+}
+
+/* Custom Status Badges */
+.badge--style-success {
+  background: var(--kozker-primary);
+  color: var(--kozker-white);
+  font-weight: 600;
+  border-radius: 20px;
+  padding: 0.25rem 0.75rem;
+}
+
+.badge--style-warning {
+  background: var(--kozker-accent);
+  color: var(--kozker-white);
+  font-weight: 600;
+  border-radius: 20px;
+  padding: 0.25rem 0.75rem;
+}
+
+.badge--style-error {
+  background: var(--kozker-dark);
+  color: var(--kozker-white);
+  font-weight: 600;
+  border-radius: 20px;
+  padding: 0.25rem 0.75rem;
+}
+
+/* Custom Loading Spinner */
+.spinner {
+  border-color: var(--kozker-primary);
+  border-top-color: transparent;
+  border-width: 3px;
+}
+
+/* Custom Toast Notifications */
+.toast--style-success {
+  background: var(--kozker-primary);
+  color: var(--kozker-white);
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(249, 115, 22, 0.3);
+}
+
+.toast--style-error {
+  background: var(--kozker-dark);
+  color: var(--kozker-white);
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(31, 41, 55, 0.3);
+}
+
+/* Custom Footer */
+.footer {
+  background: var(--kozker-light);
+  border-top: 1px solid var(--kozker-border);
+  color: var(--kozker-dark-lighter);
+}
+
+.footer a {
+  color: var(--kozker-primary);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.footer a:hover {
+  color: var(--kozker-secondary);
+  text-decoration: underline;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--kozker-light);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--kozker-primary);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--kozker-secondary);
+}
+
+/* Custom Focus States */
+*:focus {
+  outline: 2px solid var(--kozker-primary);
+  outline-offset: 2px;
+}
+
+/* Custom Animation for Page Transitions */
+.page-transition-enter {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.page-transition-enter-active {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 300ms, transform 300ms;
+}
+
+/* Custom Typography */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--kozker-dark);
+  font-weight: 700;
+}
+
+h1 {
+  color: var(--kozker-primary);
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+h2 {
+  color: var(--kozker-secondary);
+  font-size: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+/* Custom Code Blocks */
+code {
+  background: var(--kozker-light);
+  color: var(--kozker-primary);
+  padding: 0.25rem 0.5rem;
+  border-radius: 6px;
+  font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+  font-weight: 600;
+}
+
+/* Custom Link Styling */
+a {
+  color: var(--kozker-primary);
+  text-decoration: none;
+  transition: color 0.3s ease;
+  font-weight: 500;
+}
+
+a:hover {
+  color: var(--kozker-secondary);
+  text-decoration: underline;
+}
+
+/* Custom Input Styling */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+textarea,
+select {
+  border: 1px solid var(--theme-border-color);
+  border-radius: 6px;
+  padding: 0.75rem;
+  font-size: 0.875rem;
+  transition: all 0.2s ease;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus,
+textarea:focus,
+select:focus {
+  border-color: var(--kozker-primary);
+  box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.15);
+  outline: none;
+}
+
+/* Custom Checkbox and Radio Styling */
+input[type="checkbox"],
+input[type="radio"] {
+  accent-color: var(--kozker-primary);
+}
+
+/* Custom Select Dropdown */
+select {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m6 8 4 4 4-4'/%3e%3c/svg%3e");
+  background-position: right 0.5rem center;
+  background-repeat: no-repeat;
+  background-size: 1.5em 1.5em;
+  padding-right: 2.5rem;
+}
+
+/* Custom File Upload */
+.file-upload {
+  border: 2px dashed var(--theme-border-color);
+  border-radius: 8px;
+  padding: 2rem;
+  text-align: center;
+  transition: all 0.2s ease;
+}
+
+.file-upload:hover {
+  border-color: var(--kozker-primary);
+  background: rgba(249, 115, 22, 0.05);
+}
+
+/* Custom Modal Styling */
+.modal {
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(4px);
+}
+
+.modal-content {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+/* Custom Tooltip Styling */
+.tooltip {
+  background: var(--theme-elevation-800);
+  color: white;
+  border-radius: 6px;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.875rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+/* Custom Progress Bar */
+.progress-bar {
+  background: var(--theme-bg-tertiary);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progress-bar-fill {
+  background: linear-gradient(90deg, var(--nemi-primary) 0%, var(--nemi-secondary) 100%);
+  height: 100%;
+  transition: width 0.3s ease;
+}
+
+/* Custom Toggle Switch */
+.toggle-switch {
+  background: var(--theme-border-color);
+  border-radius: 9999px;
+  position: relative;
+  transition: background 0.2s ease;
+}
+
+.toggle-switch.active {
+  background: var(--nemi-primary);
+}
+
+.toggle-switch-thumb {
+  background: white;
+  border-radius: 50%;
+  transition: transform 0.2s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.toggle-switch.active .toggle-switch-thumb {
+  transform: translateX(100%);
+}
+
+/* Custom Pagination */
+.pagination {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.pagination button {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--theme-border-color);
+  background: white;
+  color: var(--theme-text-primary);
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.pagination button:hover {
+  background: var(--kozker-primary);
+  color: var(--kozker-white);
+  border-color: var(--kozker-primary);
+}
+
+.pagination button.active {
+  background: var(--kozker-primary);
+  color: var(--kozker-white);
+  border-color: var(--kozker-primary);
+}
+
+/* Custom Search Input */
+.search-input {
+  position: relative;
+}
+
+.search-input input {
+  padding-left: 2.5rem;
+}
+
+.search-input::before {
+  content: "🔍";
+  position: absolute;
+  left: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--theme-text-tertiary);
+}
+
+/* Custom Breadcrumb */
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--theme-text-secondary);
+  font-size: 0.875rem;
+}
+
+.breadcrumb a {
+  color: var(--kozker-primary);
+  text-decoration: none;
+}
+
+.breadcrumb a:hover {
+  color: var(--kozker-secondary);
+  text-decoration: underline;
+}
+
+.breadcrumb-separator {
+  color: var(--theme-text-tertiary);
+}
+
+/* Custom Empty State */
+.empty-state {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: var(--theme-text-secondary);
+}
+
+.empty-state h3 {
+  color: var(--kozker-dark);
+  margin-bottom: 0.5rem;
+}
+
+.empty-state p {
+  margin-bottom: 1.5rem;
+}
+
+/* Custom Loading State */
+.loading-state {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  color: var(--theme-text-secondary);
+}
+
+.loading-spinner {
+  width: 2rem;
+  height: 2rem;
+  border: 2px solid var(--kozker-border);
+  border-top: 2px solid var(--kozker-primary);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-right: 0.75rem;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Custom Error State */
+.error-state {
+  text-align: center;
+  padding: 2rem;
+  color: var(--kozker-dark);
+}
+
+.error-state h3 {
+  color: var(--kozker-dark);
+  margin-bottom: 0.5rem;
+}
+
+/* Custom Success State */
+.success-state {
+  text-align: center;
+  padding: 2rem;
+  color: var(--kozker-primary);
+}
+
+.success-state h3 {
+  color: var(--kozker-primary);
+  margin-bottom: 0.5rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .nav__brand h1 {
+    font-size: 1rem;
+  }
+  
+  .nav__brand img {
+    height: 24px;
+  }
+  
+  .table {
+    font-size: 0.875rem;
+  }
+  
+  .card {
+    margin: 0.5rem;
+  }
+}
+
+/* Dark Mode Support */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --theme-elevation-0: var(--kozker-dark);
+    --theme-elevation-50: var(--kozker-dark-light);
+    --theme-elevation-100: var(--kozker-dark-lighter);
+    --theme-elevation-200: #6b7280;
+    --theme-elevation-300: #9ca3af;
+    --theme-elevation-400: #d1d5db;
+    --theme-elevation-500: #e5e7eb;
+    --theme-elevation-600: #f3f4f6;
+    --theme-elevation-700: #f9fafb;
+    --theme-elevation-800: var(--kozker-white);
+    --theme-elevation-900: var(--kozker-white);
+    --theme-elevation-1000: var(--kozker-white);
+  }
+  
+  .nav {
+    background: linear-gradient(135deg, var(--kozker-secondary) 0%, var(--kozker-primary) 100%);
+  }
+  
+  .card {
+    background: var(--kozker-dark-light);
+    border-color: var(--kozker-dark-lighter);
+  }
+  
+  .table th {
+    background: linear-gradient(135deg, var(--kozker-secondary) 0%, var(--kozker-primary) 100%);
+  }
+  
+  .table tr:nth-child(even) {
+    background: var(--kozker-dark-light);
+  }
+  
+  .nav__group {
+    background: var(--kozker-dark);
+  }
+  
+  .nav__group-item {
+    color: var(--kozker-white);
+  }
+}

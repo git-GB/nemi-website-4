@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Removed body font-family here, now handled by Tailwind config and layout.tsx */
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@layer base {
+  :root {
+    --background: 0 0% 100%; /* White */
+    --foreground: 0 0% 3.9%; /* Black */
+
+    --muted: 0 0% 96.1%; /* Light Gray */
+    --muted-foreground: 0 0% 45.1%; /* Dark Gray */
+
+    --popover: 0 0% 100%; /* White */
+    --popover-foreground: 0 0% 3.9%; /* Black */
+
+    --card: 0 0% 100%; /* White */
+    --card-foreground: 0 0% 3.9%; /* Black */
+
+    --border: 0 0% 89.1%; /* Light Gray Border */
+    --input: 0 0% 89.1%; /* Light Gray Input Border */
+    --primary: 0 0% 3.9%; /* Black */
+    --primary-foreground: 0 0% 98%; /* White */
+
+    --secondary: 0 0% 96.1%; /* Light Gray */
+    --secondary-foreground: 0 0% 9%; /* Dark Gray */
+
+    --accent: 0 0% 96.1%; /* Light Gray */
+    --accent-foreground: 0 0% 9%; /* Dark Gray */
+
+    --destructive: 0 84.2% 60.2%; /* Red (for errors) */
+    --destructive-foreground: 0 0% 98%; /* White */
+
+    --ring: 0 0% 3.9%; /* Black */
+
+    --radius: 0.125rem; /* 2px */
+  }
+
+  .dark {
+    --background: 0 0% 3.9%; /* Dark Black */
+    --foreground: 0 0% 98%; /* White */
+
+    --muted: 0 0% 14.9%; /* Dark Gray */
+    --muted-foreground: 0 0% 63.9%; /* Light Gray */
+
+    --popover: 0 0% 3.9%; /* Dark Black */
+    --popover-foreground: 0 0% 98%; /* White */
+
+    --card: 0 0% 3.9%; /* Dark Black */
+    --card-foreground: 0 0% 98%; /* White */
+
+    --border: 0 0% 14.9%; /* Dark Gray Border */
+    --input: 0 0% 14.9%; /* Dark Gray Input Border */
+    --primary: 0 0% 98%; /* White */
+    --primary-foreground: 0 0% 9%; /* Black */
+
+    --secondary: 0 0% 14.9%; /* Dark Gray */
+    --secondary-foreground: 0 0% 98%; /* White */
+
+    --accent: 0 0% 14.9%; /* Dark Gray */
+    --accent-foreground: 0 0% 98%; /* White */
+
+    --destructive: 0 62.8% 30.6%; /* Darker Red */
+    --destructive-foreground: 0 0% 98%; /* White */
+
+    --ring: 0 0% 14.9%; /* Dark Gray */
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-bebas-neue);
+  }
+}
